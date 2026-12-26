@@ -1,6 +1,6 @@
 # dotfiles
 
-Snapshot of a macOS zsh setup: Oh My Zsh, Powerlevel10k, Dracula colors, an iTerm2 profile, Neovim and Homebrew packages.
+Snapshot of a macOS zsh setup: Oh My Zsh, Powerlevel10k, Dracula colors, an iTerm2 profile, Neovim, Homebrew packages and a Claude Code theme (select it with `/theme`).
 
 ## Restore
 Run `./install.sh`, then set your Git email.

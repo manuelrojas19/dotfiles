@@ -29,5 +29,9 @@ cp -R $SRC/nvim ~/.config/nvim
 P="$HOME/Library/Application Support/iTerm2/DynamicProfiles"
 mkdir -p $P && cp $SRC/iterm2/dracula.json $P/
 
+mkdir -p ~/.claude/themes
+[[ -e ~/.claude/themes/dracula.json ]] && mv ~/.claude/themes/dracula.json $BACKUP/claude-dracula.json
+cp $SRC/claude/themes/dracula.json ~/.claude/themes/
+
 echo "Done. Backup of previous files: $BACKUP"
 echo "Set your Git email: git config --global user.email you@example.com"

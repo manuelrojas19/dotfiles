@@ -1,0 +1,28 @@
+{
+  "name": "Dracula",
+  "base": "dark",
+  "overrides": {
+    "claude": "#bd93f9",
+    "claudeShimmer": "#d6bcfa",
+    "text": "#f8f8f2",
+    "inactive": "#6272a4",
+    "subtle": "#44475a",
+    "suggestion": "#8be9fd",
+    "permission": "#bd93f9",
+    "remember": "#ff79c6",
+    "success": "#50fa7b",
+    "error": "#ff5555",
+    "warning": "#f1fa8c",
+    "merged": "#bd93f9",
+    "promptBorder": "#6272a4",
+    "planMode": "#8be9fd",
+    "autoAccept": "#bd93f9",
+    "bashBorder": "#ff79c6",
+    "userMessageBackground": "#44475a",
+    "selectionBg": "#44475a",
+    "diffAdded": "#24503a",
+    "diffRemoved": "#5c2b35",
+    "diffAddedWord": "#2f7d4a",
+    "diffRemovedWord": "#96404a"
+  }
+}
