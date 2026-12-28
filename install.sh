@@ -33,5 +33,8 @@ mkdir -p ~/.claude/themes
 [[ -e ~/.claude/themes/dracula.json ]] && mv ~/.claude/themes/dracula.json $BACKUP/claude-dracula.json
 cp $SRC/claude/themes/dracula.json ~/.claude/themes/
 
+# The study-session command in .zshrc starts here
+mkdir -p ~/dev/manuelr/study
+
 echo "Done. Backup of previous files: $BACKUP"
 echo "Set your Git email: git config --global user.email you@example.com"

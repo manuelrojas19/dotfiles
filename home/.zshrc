@@ -136,3 +136,8 @@ export PATH="$BUN_INSTALL/bin:$PATH"
 
 # Dracula theme
 [[ -f ~/.dracula.zsh ]] && source ~/.dracula.zsh
+
+# Start a study session in its own folder: study-session, study-session 3, study-session math refresher
+study-session() {
+  (cd ~/dev/manuelr/study && claude "/study-coach:study-session${*:+ $*}")
+}
